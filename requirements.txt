@@ -1,0 +1,4 @@
+# searchio has ZERO runtime dependencies -- it is pure Python standard library.
+#
+# The only dependency is for running the test suite (development only):
+pytest>=7.0

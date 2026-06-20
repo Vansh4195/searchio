@@ -1,0 +1,6 @@
+How Search Engines Work
+
+A search engine builds an inverted index over a corpus of documents.
+Ranking uses BM25, which scores documents by term frequency and inverse
+document frequency. Tokenization, stemming, and stopword removal all
+improve search quality.

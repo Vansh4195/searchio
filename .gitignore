@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Default index output directory
+.searchio/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store

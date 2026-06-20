@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "searchio"
+version = "0.1.0"
+description = "A from-scratch full-text search engine in pure Python (BM25, boolean + phrase queries, persistence)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Vansh Singh" }]
+keywords = ["search", "bm25", "inverted-index", "full-text-search", "information-retrieval"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Text Processing :: Indexing",
+    "Intended Audience :: Developers",
+]
+# Zero runtime dependencies -- pure standard library.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+searchio = "searchio.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Vansh4195/searchio"
+Source = "https://github.com/Vansh4195/searchio"
+
+[tool.setuptools]
+packages = ["searchio"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
